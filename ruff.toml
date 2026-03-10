@@ -1,0 +1,14 @@
+[lint]
+select = [
+    "I", 
+    "F401", 
+    "F821", 
+    "E402", 
+    "TID252", 
+]
+
+[lint.flake8-tidy-imports]
+ban-relative-imports = "all"
+
+[lint.isort]
+known-first-party = ["src"]
